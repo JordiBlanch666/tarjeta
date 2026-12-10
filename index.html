@@ -137,6 +137,22 @@
       background: #06121c; color: #8a99a6; font-size: 11.5px; line-height: 1.6;
     }
     .pie b { color: #fff; }
+    .planes { display: flex; flex-direction: column; gap: 14px; }
+    .plan { border: 1px solid #cfd7de; border-radius: 4px; padding: 18px 16px; position: relative; }
+    .plan.destacado { border: 1.5px solid #0a1c2b; }
+    .plan .etiqueta {
+      position: absolute; top: -10px; left: 16px; background: #0a1c2b; color: #fff;
+      font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 10px;
+    }
+    .plan h3 { font-size: 15px; color: var(--verde-oscuro); }
+    .precio { font-family: "Playfair Display", serif; font-size: 28px; color: var(--verde-oscuro); margin: 4px 0 2px; }
+    .precio small { font-family: "Poppins", sans-serif; font-size: 13px; color: var(--gris); }
+    .plan .intro { font-size: 13px; color: var(--gris); margin-bottom: 8px; line-height: 1.5; }
+    .plan ul { list-style: none; }
+    .plan li { font-size: 13px; line-height: 1.55; padding: 5px 0 5px 18px; position: relative; border-top: 1px solid #edf1f4; }
+    .plan li::before { content: ""; position: absolute; left: 2px; top: 12px; width: 6px; height: 6px; background: #1d4e6b; }
+    .nota-costo { font-size: 12.5px; color: var(--gris); line-height: 1.5; border-left: 2px solid #1d4e6b; padding: 4px 0 4px 12px; }
+    .nota-costo b { color: var(--verde-oscuro); }
   </style>
 </head>
 <body>
@@ -217,6 +233,40 @@
           <div><h3>Seguimiento puntual mensual</h3>
           <p>Cita de control cada mes para evaluar tu evolución, revisar resultados y ajustar tu plan.</p></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ========== COSTOS ========== -->
+    <section class="seccion">
+      <h2 class="titulo">Costos</h2>
+      <div class="planes">
+        <div class="plan destacado">
+          <span class="etiqueta">Mejor opción</span>
+          <h3>Seguimiento mensual</h3>
+          <p class="precio">$1,000 <small>MXN / mes</small></p>
+          <p class="intro">Atención nutricional completa durante todo el mes, desde la primera consulta.</p>
+          <ul>
+            <li>Valoración clínica inicial: historia clínica, revisión de estudios de laboratorio y evaluación de tu estado nutricional.</li>
+            <li>Plan de alimentación terapéutico diseñado para tu padecimiento.</li>
+            <li>Todas las consultas de seguimiento que necesites durante el mes, por videollamada.</li>
+            <li>Cambio de menú cada semana, o antes si tu evolución lo requiere.</li>
+            <li>Ajustes del plan según tus síntomas, resultados y tolerancia a los alimentos.</li>
+            <li>Comunicación directa 24/7 por WhatsApp para dudas y reporte de síntomas.</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <h3>Seguimiento semanal</h3>
+          <p class="precio">$500 <small>MXN / semana</small></p>
+          <p class="intro">La misma atención, por un periodo de 7 días.</p>
+          <ul>
+            <li>Valoración clínica inicial y revisión de estudios de laboratorio.</li>
+            <li>Plan de alimentación terapéutico de 7 días.</li>
+            <li>Las consultas de seguimiento que necesites durante la semana, por videollamada.</li>
+            <li>Ajustes del plan según tu evolución.</li>
+            <li>Comunicación directa 24/7 por WhatsApp durante la semana.</li>
+          </ul>
+        </div>
+        <p class="nota-costo"><b>Soporte nutricional especializado</b> (nutrición enteral y parenteral): costo según valoración del caso.</p>
       </div>
     </section>
 
